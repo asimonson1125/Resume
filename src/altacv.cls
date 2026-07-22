@@ -38,12 +38,11 @@
 \LoadClass{article}
 %% v1.3.2 Hopefully this helps make the PDF
 %% file more 'friendly' with copy-paste etc
-%% v 1.6.1 Temporary fix for pdfx incompatibility; see https://tex.stackexchange.com/a/610445
+%% v 1.6.1 pdfx disabled — incompatible with LaTeX 2026 kernel
 \RequirePackage{etoolbox}
-\@ifl@t@r\fmtversion{2021-06-01}%
- {\AddToHook{package/xmpincl/after}
-   {\patchcmd\mcs@xmpincl@patchFile{\if\par}{\ifx\par}{}{\fail}}}{}
-\RequirePackage[a-1b]{pdfx}
+% \RequirePackage[a-1b]{pdfx}
+\RequirePackage{hyperref}
+\RequirePackage{xcolor}
 %% v1.3.3 Temporary fix for pdfx and biblatex incompatibility
 %% (Thanks to @badetitou for highlighting this issue)
 %% https://github.com/plk/biblatex/issues/1044
