@@ -301,9 +301,9 @@
 
 \newcommand{\cvproject}[2]{%
   {\large\color{emphasis}#1}
-  \medskip\normalsize
-  {\color{accent}\hspace{.1in}$|$\hspace{.05in}#2}\par
-  \normalsize
+  % \medskip\normalsize
+  % {\color{accent}\hspace{.1in}$|$\hspace{.05in}#2}\par
+  % \normalsize
 }
 
 \newcommand{\cvactivity}[6]{%
