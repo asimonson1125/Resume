@@ -149,7 +149,7 @@
 %%       file, the icon name is pasted
 \ExplSyntaxOn
 \NewDocumentCommand{\printinfo}{m m o}{%
-  \BeginAccSupp{method=escape,ActualText={#1:~#2}}
+  \BeginAccSupp{method=escape,ActualText={#2}}
   \IfNoValueTF{#3}{%
     \mbox{\textcolor{accent}{\normalfont #1}~\utffriendlydetokenize{#2}\hspace{2em}}%
   }{%

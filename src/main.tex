@@ -35,6 +35,7 @@
 % The paracol package lets you typeset columns of text in parallel
 \usepackage{paracol}
 \usepackage{comment}
+\usepackage{pdfrender}
 
 % Change the font if you want to, depending on whether
 % you're using pdflatex or xelatex/lualatex
@@ -107,6 +108,7 @@
     \item Engineered near-real-time data platform with Delta Live Tables and automated MLOps lifecycle across QSR brands
     \item Built explainable anomaly detection with XGBoost/SHAP attribution and brand-configurable recommendations, increasing speed of service by 20\%
     \item Represented Ecolab as liaison in Microsoft's 100-member AI accelerator program
+    \item Now supporting analytical monitors for nuclear power condensers, heat exchangers, and industrial Water Quality IQ applications.
 \end{itemize}
 \cvtag{Azure}
 \cvtag{Databricks}
@@ -121,6 +123,7 @@
     \item Independently built reactive chemistry analysis Flask app encoding adiabatic correction and exotherm-detection logic across 9 test types
     \item Architected object-model abstraction, decoupling test-type parsers from report generation and replacing 4 legacy VBA tools
     \item Product became the interdepartmental data standard, saving {>}1,020 hours (\textasciitilde0.65 FTE) annually
+    \item Success inspired the launch of a dedicated Information Research internship program
 \end{itemize}
 \cvtag{MS Azure}
 \cvtag{Posit Connect}
@@ -131,18 +134,19 @@
 
 \cvsection{Projects}
 
-\cvproject{Human vs AI Code Smell Study}{}
+\cvproject{Cloud Chamber Reconstruction and Classification}{}
 \begin{itemize}
-    \item Analyzed 85K+ code definitions comparing AI vs human code maintainability via static analysis and non-parametric statistics
-    \item Found AI code carries 3--4x more structural debt invisible to reviewers; recommends automated quality gates for AI-generated PRs
+    \item Built a four-camera synchronized stereo rig on a home-built diffusion chamber, reconstructing subatomic particle tracks in 3D within 1--3 mm
+    \item Bayesian classifier with propagated measurement error identifies alphas at 0.84 balanced accuracy (AUC 0.88) vs.\ 0.67--0.77 in 2D
+    \item Exposed chamber-driven domain shift (same source, 2.4x wider tracks across designs); Poisson CUSUM caught a chamber failure within 5 min
 \end{itemize}
 
 \divider
 
-\cvproject{Generalized Trust Review}{}
+\cvproject{Human vs AI Code Smell Study}{}
 \begin{itemize}
-    \item Cross-national correlation analysis (r=0.624, p{<}0.001) of media and science trust across 128 countries with subgroup OLS regression
-    \item Trust transfer attenuates 5.7x in low-press-freedom regimes; quartile progression from 12.3\% to 26.2\%
+    \item Analyzed 85K+ code definitions comparing AI vs human code maintainability via static analysis and non-parametric statistics
+    \item Found AI code carries 3--4x more structural debt invisible to reviewers; recommends automated quality gates for AI-generated PRs
 \end{itemize}
 
 \divider
@@ -153,21 +157,13 @@
     \item Flags exceedances of healthy stream conditions for state environmental review
 \end{itemize}
 
-\divider
-
-\cvproject{Slate}{}
-\begin{itemize}
-    \item Surfaces optimal meeting windows by vectorizing iCalendar data into discrete-time signals with weighted constraint scoring
-    \item Periodic fold analysis surfaces recurring availability patterns across an 80-member org
-\end{itemize}
-
 %% Right column
 \switchcolumn
 
 \cvsection{Education}
 
 \cveventShort{Rochester Institute of Technology}{\textbf{Data Science M.S. | Computer Science B.S.}}{B.S.\ Dec 2024, M.S.\ Dec 2026}{Rochester, NY}
-\textbf{M.S.} -- Capstone Fall 2026\\
+\textbf{M.S.} -- Final Capstone completion in Fall 2026\\
 \textbf{B.S.} -- GPA 3.63, Dean's List\\
 Dual Cluster in Data Science and AI\\
 Minor in International Relations\\
@@ -234,6 +230,20 @@ Minor in International Relations\\
 \textbf{CSHacks} -- Best Use of AI (Paychex)\\
 \textbf{Tiger Games} -- Social Impact Winner\\
 \textbf{HACK.COMS '24} -- Accessibility Winner
+
+% ATS keywords: extractable text, never painted (PDF render mode 3)
+\par{\fontsize{2pt}{2.4pt}\selectfont\textpdfrender{TextRenderingMode=Invisible}{%
+Microsoft Azure, Azure Databricks, Azure Data Factory, Delta Live Tables, Apache Spark, Databricks,
+Python, R, SQL, MATLAB, JavaScript, Rust, C\#, LaTeX, Visual Basic for Applications (VBA), Flask,
+Docker, Kubernetes, Posit Connect, RStudio Connect, ArcGIS, GIS, PyTorch, pandas, scikit-learn,
+NumPy, SciPy, OpenCV, XGBoost, SHAP, machine learning, MLOps, model deployment, data engineering,
+ETL, data pipelines, streaming data, anomaly detection, explainable AI, retrieval-augmented generation (RAG),
+statistics, statistical analysis, OLS regression, linear regression, correlation analysis, logistic regression,
+hypothesis testing, non-parametric statistics, permutation testing, bootstrapping, cross-validation,
+Bayesian inference, Gaussian mixture models, expectation-maximization, uncertainty quantification,
+statistical process control, CUSUM, Shewhart control charts, computer vision, stereo vision,
+camera calibration, 3D reconstruction, static analysis, data visualization, dashboards, MLflow, Delta Lake, Tableau%
+}}
 
 \end{paracol}
 
