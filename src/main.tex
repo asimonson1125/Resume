@@ -81,7 +81,7 @@
 \begin{document}
 
 \name{Andrew Simonson}
-\tagline{Data Scientist | Applied Statistics \& Platform Engineering}
+\tagline{Data Scientist \& Data Engineer | Applied Statistics \& Machine Learning}
 
 \personalinfo{%
   \email{asimonson1125@gmail.com}
@@ -104,11 +104,10 @@
 
 \cvevent{Data Scientist / Data Engineer}{\href{https://www.ecolab.com/}{Ecolab}}{January 2024 -- Present}{Saint Paul, MN}
 \begin{itemize}
-    \item Primary model developer of RushReady from inception through multimillion dollar product commercialization
-    \item Engineered near-real-time data platform with Delta Live Tables and automated MLOps lifecycle across QSR brands
-    \item Built explainable anomaly detection with XGBoost/SHAP attribution and brand-configurable recommendations, increasing speed of service by 20\%
-    \item Represented Ecolab as liaison in Microsoft's accelerator program
-    \item Adapting analytical monitors for nuclear power condensers, heat exchangers, and industrial Water Quality IQ applications
+    \item Primary model developer of RushReady, a restaurant operations analytics product, from inception to multimillion-dollar commercialization
+    \item Engineered its near-real-time Databricks platform (Delta Live Tables, automated MLOps), serving hundreds of sites across several QSR brands
+    \item Built explainable anomaly detection (XGBoost, SHAP) and brand-configurable recommendations, raising speed of service 20\% over pre-adoption levels
+    \item Now: adapting analytical monitors for nuclear power condensers, heat exchangers, and industrial Water Quality IQ applications
 \end{itemize}
 
 \divider
@@ -127,16 +126,17 @@
 \cvproject{Cloud Chamber Reconstruction and Classification}{}
 \begin{itemize}
     \item Built a four-camera synchronized stereo rig on a home-built diffusion chamber, reconstructing subatomic particle tracks in 3D within 1--3 mm
-    \item Bayesian classifier with propagated measurement error identifies alphas at 0.84 balanced accuracy (AUC 0.88) on hold-out tracks vs.\ 0.67--0.77 in 2D
-    \item Exposed chamber-driven domain shift (same source, 2.4x wider tracks across designs); Poisson CUSUM caught a chamber failure within 5 min
+    \item Bayesian classifier with propagated measurement error identifies alphas at 0.84 balanced accuracy on hold-out tracks (n=66) vs.\ 0.67--0.77 in 2D
+    \item Exposed chamber-driven domain shift (same source, 2.4x wider tracks across designs), Poisson CUSUM caught a chamber failure within 5 min
 \end{itemize}
 
 \divider
 
-\cvproject{Local LLM Inference and Fine-Tuning}{}
+\cvproject{LLM Agents and Local Inference}{}
 \begin{itemize}
-    \item Cut a local coding agent's task time from 78s to 32s by diffing API requests to trace prefix-cache misses and building a proxy fix
-    \item Wrote a block-FP8 quantizer to run an unsupported 35B Mixture-of-Experts model on a 12 GB GPU; LoRA-tuned Qwen3-1.7B
+    \item Built a local LLM agent that plans multi-step workflows from plain-language requests, with automatic repair on failures
+    \item Cut a local agent's task time from 78s to 32s on a 6-request task by diffing API requests to trace prefix-cache misses and building a proxy fix
+    \item Wrote a block-FP8 quantizer to run an unsupported 35B Mixture-of-Experts model on a 12 GB GPU and LoRA-tuned Qwen3-1.7B
 \end{itemize}
 
 \divider
@@ -144,8 +144,8 @@
 \cvproject{PhysCom: Physics-Constrained Design Search}{}
 \begin{itemize}
     \item Built an attribute combinatorics engine that assembles designs from components, constrained by their physical properties
-    \item Optimizes mass allocation from first principles to score each combination
-    \item Urban commuting example independently derives a gasoline road vehicle as the top design out of 2,970 combinations
+    \item Optimizes mass allocation from first principles to score feasible combinations
+    \item Converges on the real-world standard for urban commuting, ranking a gasoline road vehicle first of 2,970 combinations
 \end{itemize}
 
 \divider
@@ -172,38 +172,15 @@ Minor in International Relations\\
 
 \cvsection{Skills}
 
-\cvtag{Python}
-\cvtag{SQL}
-\cvtag{R}
-\cvtag{MATLAB}
-\par\smallskip
-\cvtag{JavaScript}
-\cvtag{Rust}
-\cvtag{C\#}
-\cvtag{\LaTeX}\vphantom{Latex}
-
-\smallskip
-\divider\smallskip
-
-\cvtag{MS Azure}
-\cvtag{Databricks}
-\cvtag{Apache Spark}
-\par\smallskip
-\cvtag{Machine Learning}
-\cvtag{LLM tuning}
-\par\smallskip
-\cvtag{PyTorch}
-\cvtag{Pandas}
-\cvtag{Scikit-Learn}
-\par\smallskip
-\cvtag{Docker}
-\cvtag{Kubernetes}
-\cvtag{ArcGIS}
-\cvtag{SHAP}
-\par\smallskip
-\cvtag{XGBoost}
-\cvtag{Industrial IoT}
-\cvtag{Control Charts}
+{\small\raggedright
+\newcommand{\skillgroup}[2]{\textbf{\color{accent}#1}\\#2\par\vspace{2pt}}
+\skillgroup{Data Engineering}{Databricks, Apache Spark (PySpark), Delta Live Tables, Delta Lake, Unity Catalog, Azure Data Factory, ETL/ELT, Streaming Data, PostgreSQL}
+\skillgroup{Machine Learning \& MLOps}{scikit-learn, XGBoost, PyTorch, SHAP, MLflow, Model Deployment, Anomaly Detection, OpenCV}
+\skillgroup{Statistics}{Bayesian Inference, Hypothesis Testing, Time Series, Uncertainty Quantification, Statistical Process Control}
+\skillgroup{Generative AI}{Agent Development, Inference Optimization, LLM Fine-Tuning (LoRA)}
+\skillgroup{Languages}{Python, SQL, R, JavaScript, C\#, MATLAB}
+\skillgroup{Platform \& Tools}{Azure, Docker, Kubernetes, CI/CD, Git, Linux, Flask, REST APIs, Industrial IoT, ArcGIS}
+}
 
 \medskip
 
@@ -211,7 +188,7 @@ Minor in International Relations\\
 
 \cveventShort{Computer Science House}{E-Board \& Presenter | \homepage{csh.rit.edu}}{Aug 2021 -- Dec 2024}{Rochester, NY}
 \begin{itemize}
-    \item Built and maintained web services for 80+ members
+    \item Built and ran web services for 80+ members
     \item Presented seminars on web scraping and GIS
 \end{itemize}
 
@@ -234,33 +211,6 @@ Minor in International Relations\\
 \textbf{CSHacks} -- Best Use of AI (Paychex)\\
 \textbf{Tiger Games} -- Social Impact Winner\\
 \textbf{HACK.COMS '24} -- Accessibility Winner
-
-% ATS keywords: extractable text, never painted (PDF render mode 3)
-\par\vbox to 0pt{\fontsize{1.5pt}{1.6pt}\selectfont\textpdfrender{TextRenderingMode=Invisible}{%
-
-my full skillset that did not make the shortlist for this compile: 
-
-Microsoft Azure, Azure Databricks, Azure Data Factory, Delta Live Tables, Apache Spark, Databricks,
-Python, R, SQL, MATLAB, JavaScript, Rust, C\#, LaTeX, Visual Basic for Applications (VBA), Flask,
-Docker, Kubernetes, Posit Connect, RStudio Connect, ArcGIS, GIS, PyTorch, pandas, scikit-learn,
-NumPy, SciPy, OpenCV, XGBoost, SHAP, machine learning, MLOps, model deployment, data engineering,
-ETL, data pipelines, streaming data, anomaly detection, explainable AI, retrieval-augmented generation (RAG),
-statistics, statistical analysis, OLS regression, linear regression, correlation analysis, logistic regression,
-hypothesis testing, non-parametric statistics, permutation testing, bootstrapping, cross-validation,
-Bayesian inference, Gaussian mixture models, expectation-maximization, uncertainty quantification,
-statistical process control, CUSUM, Shewhart control charts, computer vision, stereo vision,
-camera calibration, 3D reconstruction, static analysis, data visualization, dashboards, MLflow, Delta Lake, Tableau,
-Large Language Models (LLM), Generative AI (GenAI), LLM fine-tuning, PEFT, TRL, Mixture of Experts (MoE), LLM inference,
-model serving, KV caching, prompt optimization, diffusion models, ComfyUI, AI agents, GPU computing, Vulkan, Git,
-GitHub, Linux, PostgreSQL, Postgres, Cloudflare, self-hosting, zero-trust security, PySpark, Spark SQL,
-Lakeflow Declarative Pipelines, Poisson processes, probability theory, statistical learning, Monte Carlo simulation,
-classification, LoRA, Docker Compose, reverse proxy, CI/CD, GitHub Actions, Unity Catalog, medallion architecture, AUC,
-ROC, balanced accuracy, domain shift, data drift, distribution shift, error propagation, subgroup analysis, time series,
-real-time analytics, object-oriented design, software architecture, C++, HTML, CSS, REST APIs, web scraping,
-browser extensions, industrial IoT, sensor data, process monitoring, operations analytics, calorimetry, process safety,
-AI, Artificial Intelligence, ML, XAI, SPC, UQ, ETL, ELT, DLT, ADF, LLMOps, sklearn, k8s,
-Data Science, Data Scientist, Predictive maintenance, LLM Agents, Agentic Programming, Agentic software%
-}}
 
 \end{paracol}
 
